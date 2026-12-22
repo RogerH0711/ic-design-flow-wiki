@@ -24,3 +24,6 @@ under its original license (BSD-3-Clause, Apache-2.0, ISC, CC-BY-4.0,
 LGPL-3.0-only OR Artistic-2.0); license texts are in `raw/licenses/`.
 Figures from the original documents are not copied. The wiki pages are
 paraphrased summaries that cite the raw file and section they come from.
+
+Everything outside `raw/` (scripts, wiki pages, slides) is released under the
+[MIT License](LICENSE).
